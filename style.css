@@ -1,14 +1,100 @@
-body {
-  font-family: sans-serif;
-  text-align: center;
-  background: #f4f4f4;
+* {
+  box-sizing: border-box;
 }
 
-#game {
-  background: #fff;
-  border: 1px solid #999;
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+  background: linear-gradient(135deg, #1f2d3d, #2c3e50);
+  color: #ecf0f1;
+}
+
+.wrap {
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  margin: 0 0 16px;
+  letter-spacing: 2px;
 }
 
 .info {
-  margin: 10px 0;
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.info span {
+  font-size: 16px;
+}
+
+.info b {
+  color: #f1c40f;
+}
+
+button {
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 14px;
+  cursor: pointer;
+  background: #27ae60;
+  color: #fff;
+  transition: opacity 0.2s;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+button:disabled {
+  background: #7f8c8d;
+  cursor: not-allowed;
+}
+
+#game {
+  background: #101820;
+  border: 2px solid #34495e;
+  border-radius: 10px;
+  max-width: 100%;
+}
+
+.tip {
+  margin-top: 10px;
+  font-size: 13px;
+  color: #bdc3c7;
+}
+
+.dpad {
+  display: none;
+  margin-top: 14px;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.dpad-row {
+  display: flex;
+  gap: 8px;
+}
+
+.dpad button {
+  width: 52px;
+  height: 52px;
+  font-size: 18px;
+  background: #34495e;
+}
+
+@media (max-width: 600px) {
+  .dpad {
+    display: flex;
+  }
 }
